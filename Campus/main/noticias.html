@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Informações | Campus IPNK</title>
+
+    <link rel="stylesheet" href="../css/noticias.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <div class="logo">
+            <img src="../assets/Img/img.ipnk/1791492867947.jpg"
+                 alt="Logo Campus IPNK">
+
+            <div class="log-name">
+                <h1>Campus IPNK</h1>
+                <p>Instituto Politecnico Sambizanga</p>
+            </div>
+        </div>
+
+        <nav class="nav">
+            <a href="index.html">Início</a>
+            <a href="noticias.html">Sobre</a>
+            <a href="cursos.html">Cursos</a>
+            <a href="professores.html">Professor</a>
+            <a href="noticias.html" class="ativo">Informações</a>
+            <a href="login.html">Entrar</a>
+            <a href="sobr-dev.html">Quem somos</a>
+        </nav>
+
+        <button class="menu-toggle" onclick="abrirMenu()">☰</button>
+
+    </header>
+
+
+    <!-- ================= MENU MOBILE ================= -->
+    <div id="menuMobile" class="menu-mobile">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="cursos.html">Cursos</a>
+        <a href="professores.html">Professor</a>
+        <a href="noticias.html">Informações</a>
+        <a href="login.html">Entrar</a>
+        <a href="sobr-dev.html">Quem somos</a>
+    </div>
+
+
+    <!-- ================= CONTEÚDO ================= -->
+    <main>
+
+        <!-- HERO -->
+        <section class="hero-noticias">
+
+            <div class="hero-conteudo">
+                <span class="etiqueta">CAMPUS IPNK</span>
+
+                <h2>Informações do IPNK</h2>
+
+                <p>
+                    Acompanhe as notícias, atividades, projetos,
+                    comunicados, vídeos e momentos do Instituto
+                    Politécnico Sambizanga.
+                </p>
+
+                <div class="pesquisa">
+                    <input
+                        type="text"
+                        id="campoPesquisa"
+                        placeholder="Pesquisar notícias..."
+                        oninput="pesquisarNoticias()">
+
+                    <button onclick="pesquisarNoticias()">
+                        🔎
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ================= NOTÍCIA DESTAQUE ================= -->
+        <section class="secao destaque-secao">
+
+            <div class="titulo-secao">
+                <span>DESTAQUE</span>
+                <h2>Notícia em destaque</h2>
+            </div>
+
+            <div id="noticiaDestaque" class="noticia-destaque">
+                <!-- preenchido pelo JS -->
+            </div>
+
+        </section>
+
+
+        <!-- ================= ÚLTIMAS NOTÍCIAS ================= -->
+        <section class="secao">
+
+            <div class="titulo-secao">
+                <span>NOTÍCIAS</span>
+                <h2>Últimas notícias</h2>
+            </div>
+
+            <div id="listaNoticias" class="grid-noticias">
+            </div>
+
+        </section>
+
+
+        <!-- ================= COMUNICADOS ================= -->
+        <section class="secao comunicados">
+
+            <div class="titulo-secao">
+                <span>AVISOS</span>
+                <h2>Comunicados</h2>
+            </div>
+
+            <div id="listaComunicados" class="lista-comunicados">
+            </div>
+
+        </section>
+
+
+        <!-- ================= VÍDEOS ================= -->
+        <section class="secao">
+
+            <div class="titulo-secao">
+                <span>VÍDEOS</span>
+                <h2>Vídeos do IPNK</h2>
+
+                <p>
+                    Conheça o IPNK através dos nossos alunos,
+                    projetos, atividades e eventos.
+                </p>
+            </div>
+
+            <div id="listaVideos" class="grid-videos">
+            </div>
+
+        </section>
+
+
+        <!-- ================= GALERIA ================= -->
+        <section class="secao galeria-secao">
+
+            <div class="titulo-secao">
+                <span>GALERIA</span>
+                <h2>Fotos do IPNK</h2>
+
+                <p>
+                    Alguns momentos e espaços do Instituto
+                    Politécnico Sambizanga.
+                </p>
+            </div>
+
+            <div id="galeriaFotos" class="galeria">
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONHEÇA O IPNK ================= -->
+        <section class="secao conheca">
+
+            <div class="titulo-secao">
+                <span>IPNK</span>
+                <h2>Conheça o Campus IPNK</h2>
+            </div>
+
+            <div class="conheca-grid">
+
+                <div class="info-card">
+                    <div class="icone">🏫</div>
+
+                    <h3>A nossa instituição</h3>
+
+                    <p>
+                        O Campus IPNK é uma instituição dedicada
+                        à formação técnico-profissional e ao
+                        desenvolvimento de competências para os
+                        desafios do futuro.
+                    </p>
+                </div>
+
+
+                <div class="info-card">
+                    <div class="icone">💻</div>
+
+                    <h3>Formação técnica</h3>
+
+                    <p>
+                        Os alunos têm acesso a diferentes áreas
+                        de formação e a uma aprendizagem orientada
+                        para conhecimentos teóricos e práticos.
+                    </p>
+                </div>
+
+
+                <div class="info-card">
+                    <div class="icone">🔬</div>
+
+                    <h3>Laboratórios</h3>
+
+                    <p>
+                        O IPNK conta com espaços destinados
+                        às atividades práticas e ao desenvolvimento
+                        de projetos dos estudantes.
+                    </p>
+                </div>
+
+
+                <div class="info-card">
+                    <div class="icone">🚀</div>
+
+                    <h3>Projetos e inovação</h3>
+
+                    <p>
+                        Incentivamos os alunos a desenvolver
+                        ideias, projetos e soluções utilizando
+                        os conhecimentos adquiridos.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PUBLICAÇÕES ================= -->
+        <section class="secao publicacoes">
+
+            <div class="titulo-secao">
+                <span>COMUNIDADE IPNK</span>
+                <h2>Publicações</h2>
+
+                <p>
+                    Futuramente esta área poderá receber
+                    informações publicadas por professores
+                    e pela secretaria.
+                </p>
+            </div>
+
+            <div class="publicacao-aviso">
+
+                <div class="publicacao-icone">
+                    📢
+                </div>
+
+                <div>
+                    <h3>Informações da comunidade escolar</h3>
+
+                    <p>
+                        Professores e Secretária poderão
+                        futuramente publicar informações,
+                        comunicados e novidades para a
+                        comunidade escolar.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= MODAL NOTÍCIA ================= -->
+    <div id="modalNoticia" class="modal">
+
+        <div class="modal-conteudo">
+
+            <button class="fechar" onclick="fecharNoticia()">
+                ×
+            </button>
+
+            <img id="modalImagem" src="" alt="Imagem da notícia">
+
+            <div class="modal-corpo">
+
+                <span id="modalData"></span>
+
+                <h2 id="modalTitulo"></h2>
+
+                <p id="modalTexto"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= MODAL FOTO ================= -->
+    <div id="modalFoto" class="modal">
+
+        <button class="fechar foto-fechar" onclick="fecharFoto()">
+            ×
+        </button>
+
+        <button class="foto-anterior" onclick="fotoAnterior()">
+            ❮
+        </button>
+
+        <img id="fotoGrande" src="" alt="Foto do IPNK">
+
+        <button class="foto-proxima" onclick="fotoProxima()">
+            ❯
+        </button>
+
+    </div>
+
+    <footer class="footer">
+
+        <div class="footer-conteudo">
+
+            <div class="footer-coluna">
+
+                <h3>Campus IPNK</h3>
+
+                <p>
+                    Instituto Politecnico Sambizanga
+                </p>
+
+                <p>
+                    Educação, tecnologia e formação
+                    para o futuro.
+                </p>
+
+            </div>
+
+
+            <div class="footer-coluna">
+
+                <h3>Informações</h3>
+
+                <a href="noticias.html">Notícias</a>
+                <a href="noticias.html">Vídeos</a>
+                <a href="noticias.html">Galeria</a>
+                <a href="sobr-dev.html">Quem somos</a>
+
+            </div>
+
+
+            <div class="footer-coluna">
+
+                <h3>Contactos</h3>
+
+                <p>Instituto Politecnico Sambizanga</p>
+                <p>Luanda - Angola</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+            © <span id="anoAtual"></span> Campus IPNK.
+            Todos os direitos reservados.
+        </div>
+
+    </footer>
+
+
+    <script src="../js/noticias.js"></script>
+
+</body>
+</html>

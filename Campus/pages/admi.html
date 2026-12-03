@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Administrador - Campus IPNK</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+
+<div class="admin-container">
+
+    
+    <aside class="sidebar" id="5yp6kt">
+
+        <div class="logo-area">
+            <img src="../assets/Img/img.ipnk/1791492867947.jpg" alt="Logo IPNK">
+
+            <div>
+                <h2>Campus IPNK</h2>
+                <p>Administrador</p>
+            </div>
+        </div>
+
+        <nav class="menu">
+
+            <button class="menu-item active"
+                    onclick="mostrarPagina('inicio', this)">
+                🏠 <span>Início</span>
+            </button>
+
+            <button class="menu-item"
+                    onclick="mostrarPagina('alunos', this)">
+                👨‍🎓 <span>Alunos</span>
+            </button>
+
+            <button class="menu-item"
+                    onclick="mostrarPagina('professores', this)">
+                👨‍🏫 <span>Professores</span>
+            </button>
+
+            <button class="menu-item"
+                    onclick="mostrarPagina('secretaria', this)">
+                🏢 <span>Secretaria</span>
+            </button>
+
+            <button class="menu-item"
+                    onclick="mostrarPagina('disciplinas', this)">
+                📚 <span>Disciplinas</span>
+            </button>
+
+            <button class="menu-item"
+                    onclick="mostrarPagina('turmas', this)">
+                👥 <span>Turmas</span>
+            </button>
+
+            <button class="menu-item"
+                    onclick="mostrarPagina('cursos', this)">
+                🎓 <span>Cursos</span>
+            </button>
+
+            <button class="menu-item"
+                    onclick="mostrarPagina('horarios', this)">
+                🕐 <span>Horários</span>
+            </button>
+
+            <button class="menu-item"
+                    onclick="mostrarPagina('pedidos', this)">
+                📩 <span>Pedidos</span>
+            </button>
+
+            <button class="menu-item"
+                    onclick="mostrarPagina('configuracoes', this)">
+                ⚙️ <span>Configurações</span>
+            </button>
+
+            <button class="menu-item sair"
+                    onclick="sair()">
+                🚪 <span>Sair</span>
+            </button>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- ================= CONTEÚDO ================= -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-mobile"
+                    onclick="abrirMenuAdmin()">
+                ☰
+            </button>
+
+            <div class="topbar-titulo">
+                <h1 id="tituloPagina">Painel do Administrador</h1>
+                <p>Gestão do Campus IPNK</p>
+            </div>
+
+            <div class="admin-user">
+
+                <div class="admin-avatar" id="admin-avatar">
+                    A
+                </div>
+
+                <div>
+                    <strong id="nomeAdministrador">
+                        Administrador
+                    </strong>
+
+                    <small>Administrador</small>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= INÍCIO ================= -->
+        <section id="inicio" class="pagina ativa">
+
+            <div class="etiqueta">
+                PAINEL ADMINISTRATIVO
+            </div>
+
+            <div class="boas-vindas">
+                <h2>Bem-vindo, Administrador 👋</h2>
+
+                <p>
+                    Aqui pode controlar e acompanhar toda a estrutura
+                    do Campus IPNK.
+                </p>
+            </div>
+
+
+            <!-- CARDS -->
+            <div class="cards-resumo">
+
+                <div class="card-resumo">
+                    <span>👨‍🎓</span>
+                    <div>
+                        <p>Alunos</p>
+                        <h3 id="totalAlunos">0</h3>
+                    </div>
+                </div>
+
+                <div class="card-resumo">
+                    <span>👨‍🏫</span>
+                    <div>
+                        <p>Professores</p>
+                        <h3 id="totalProfessores">0</h3>
+                    </div>
+                </div>
+
+                <div class="card-resumo">
+                    <span>🏢</span>
+                    <div>
+                        <p>Secretaria</p>
+                        <h3 id="totalSecretaria">0</h3>
+                    </div>
+                </div>
+
+                <div class="card-resumo">
+                    <span>📚</span>
+                    <div>
+                        <p>Disciplinas</p>
+                        <h3 id="totalDisciplinas">0</h3>
+                    </div>
+                </div>
+
+                <div class="card-resumo">
+                    <span>👥</span>
+                    <div>
+                        <p>Turmas</p>
+                        <h3 id="totalTurmas">0</h3>
+                    </div>
+                </div>
+
+                <div class="card-resumo">
+                    <span>🎓</span>
+                    <div>
+                        <p>Classes</p>
+                        <h3 id="totalClasses">0</h3>
+                    </div>
+                </div>
+
+                <div class="card-resumo">
+                    <span>🕐</span>
+                    <div>
+                        <p>Períodos</p>
+                        <h3 id="totalPeriodos">0</h3>
+                    </div>
+                </div>
+
+                <div class="card-resumo">
+                    <span>🚪</span>
+                    <div>
+                        <p>Salas</p>
+                        <h3 id="totalSalas">16</h3>
+                    </div>
+                </div>
+
+                <div class="card-resumo">
+                    <span>🧪</span>
+                    <div>
+                        <p>Laboratórios</p>
+                        <h3 id="totalLaboratorios">6</h3>
+                    </div>
+                </div>
+
+                <div class="card-resumo">
+                    <span>🏫</span>
+                    <div>
+                        <p>Cursos</p>
+                        <h3 id="totalCursos">4</h3>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="area-dashboard">
+
+                <div class="bloco-dashboard">
+
+                    <div class="cabecalho-bloco">
+                        <h3>Atividades recentes</h3>
+                    </div>
+
+                    <div id="atividadesRecentes"
+                         class="atividade-vazia">
+                        Nenhuma atividade registada.
+                    </div>
+
+                </div>
+
+
+                <div class="bloco-dashboard">
+
+                    <div class="cabecalho-bloco">
+                        <h3>Ações rápidas</h3>
+                    </div>
+
+                    <div class="acoes-rapidas">
+
+                        <button onclick="mostrarPagina('alunos')">
+                            + Adicionar aluno
+                        </button>
+
+                        <button onclick="mostrarPagina('professores')">
+                            + Adicionar professor
+                        </button>
+
+                        <button onclick="mostrarPagina('turmas')">
+                            + Adicionar turma
+                        </button>
+
+                        <button onclick="mostrarPagina('disciplinas')">
+                            + Adicionar disciplina
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ALUNOS ================= -->
+        <section id="alunos" class="pagina">
+
+            <div class="cabecalho-pagina">
+
+                <div>
+                    <span class="etiqueta">GESTÃO</span>
+                    <h2>Alunos</h2>
+                    <p>Cadastro e organização dos alunos.</p>
+                </div>
+
+                <button class="botao-principal"
+                        onclick="abrirCadastroAluno()">
+                    + Adicionar aluno
+                </button>
+
+            </div>
+
+            <div id="listaAlunos" class="area-listagem"></div>
+
+        </section>
+
+
+        <!-- ================= PROFESSORES ================= -->
+        <section id="professores" class="pagina">
+
+            <div class="cabecalho-pagina">
+
+                <div>
+                    <span class="etiqueta">GESTÃO</span>
+                    <h2>Professores</h2>
+                    <p>Professores cadastrados no sistema.</p>
+                </div>
+
+                <button class="botao-principal"
+                        onclick="abrirCadastroProfessor()">
+                    + Adicionar professor
+                </button>
+
+            </div>
+
+            <div id="listaProfessores"
+                 class="area-listagem"></div>
+
+        </section>
+
+
+        <!-- ================= SECRETARIA ================= -->
+        <section id="secretaria" class="pagina">
+
+            <div class="cabecalho-pagina">
+
+                <div>
+                    <span class="etiqueta">GESTÃO</span>
+                    <h2>Secretaria</h2>
+                    <p>Funcionários da secretaria.</p>
+                </div>
+
+                <button class="botao-principal"
+                        onclick="abrirCadastroSecretaria()">
+                    + Adicionar secretária
+                </button>
+
+            </div>
+
+            <div id="listaSecretaria"
+                 class="area-listagem"></div>
+
+        </section>
+
+
+        <!-- ================= DISCIPLINAS ================= -->
+        <section id="disciplinas" class="pagina">
+
+            <div class="cabecalho-pagina">
+
+                <div>
+                    <span class="etiqueta">ACADÉMICO</span>
+                    <h2>Disciplinas</h2>
+                    <p>Disciplinas disponíveis no sistema.</p>
+                </div>
+
+                <button class="botao-principal"
+                        onclick="abrirModalDisciplina()">
+                    + Adicionar disciplina
+                </button>
+
+            </div>
+
+            <div id="listaDisciplinas"
+                 class="area-listagem"></div>
+
+        </section>
+
+
+        <!-- ================= TURMAS ================= -->
+        <section id="turmas" class="pagina">
+
+            <div class="cabecalho-pagina">
+
+                <div>
+                    <span class="etiqueta">ESTRUTURA</span>
+                    <h2>Turmas</h2>
+
+                    <p>
+                        Organize as turmas por sala, curso,
+                        classe, período e ano lectivo.
+                    </p>
+                </div>
+
+                <button class="botao-principal"
+                        onclick="abrirModalTurma()">
+                    + Adicionar turma
+                </button>
+
+            </div>
+
+            <div id="listaTurmas"
+                 class="area-listagem"></div>
+
+        </section>
+
+
+        <!-- ================= CURSOS ================= -->
+        <section id="cursos" class="pagina">
+
+            <div class="cabecalho-pagina">
+
+                <div>
+                    <span class="etiqueta">ACADÉMICO</span>
+                    <h2>Cursos</h2>
+
+                    <p>
+                        Cursos existentes no Campus IPNK.
+                    </p>
+                </div>
+
+                <button class="botao-principal"
+                        onclick="abrirModalCurso()">
+                    + Adicionar curso
+                </button>
+
+            </div>
+
+            <div id="listaCursos"
+                 class="area-listagem"></div>
+
+        </section>
+
+
+        <!-- ================= HORÁRIOS ================= -->
+        <section id="horarios" class="pagina">
+
+            <div class="cabecalho-pagina">
+
+                <div>
+                    <span class="etiqueta">ACADÉMICO</span>
+                    <h2>Horários</h2>
+
+                    <p>
+                        Organização dos horários das turmas.
+                    </p>
+                </div>
+
+            </div>
+
+            <div id="listaHorarios"
+                 class="area-listagem"></div>
+
+        </section>
+
+
+        <!-- ================= PEDIDOS ================= -->
+        <section id="pedidos" class="pagina">
+
+            <div class="cabecalho-pagina">
+
+                <div>
+                    <span class="etiqueta">COMUNICAÇÃO</span>
+                    <h2>Pedidos</h2>
+
+                    <p>
+                        Pedidos enviados pelos utilizadores.
+                    </p>
+                </div>
+
+            </div>
+
+            <div id="listaPedidos"
+                 class="area-listagem"></div>
+
+        </section>
+
+
+        <!-- ================= CONFIGURAÇÕES ================= -->
+        <section id="configuracoes" class="pagina">
+
+            <div class="cabecalho-pagina">
+
+                <div>
+                    <span class="etiqueta">SISTEMA</span>
+                    <h2>Configurações</h2>
+
+                    <p>
+                        Configurações do administrador.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="formulario-config">
+
+                <label>
+                    Nome do administrador
+                </label>
+
+                <input type="text"
+                       id="adminNomeConfig"
+                       placeholder="Nome">
+
+                <button class="botao-principal"
+                        onclick="guardarNomeAdministrador()">
+                    Guardar
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- MODAL ALUNO -->
+<!-- ================================================= -->
+
+<div id="modalAluno" class="modal">
+
+    <div class="modal-conteudo">
+
+        <button class="fechar-modal"
+                onclick="fecharModalAluno()">
+            ×
+        </button>
+
+        <h2>Adicionar aluno</h2>
+
+        <p class="subtitulo-modal">
+            Preencha os dados do aluno.
+        </p>
+
+        <form id="formAluno">
+
+            <div class="grupo-campo">
+
+                <label>Nome completo</label>
+
+                <input type="text"
+                       id="alunoNome"
+                       required>
+
+            </div>
+
+
+            <div class="grupo-campo">
+
+                <label>Email</label>
+
+                <input type="email"
+                       id="alunoEmail"
+                       required>
+
+            </div>
+
+
+            <div class="grupo-campo">
+
+                <label>Telefone</label>
+
+                <input type="text"
+                       id="alunoTelefone"
+                       required>
+
+            </div>
+
+
+            <div class="grupo-campo">
+
+                <label>Classe</label>
+
+                <select id="alunoClasse"
+                        required>
+
+                    <option value="">
+                        Selecione a classe
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="grupo-campo">
+
+                <label>Curso</label>
+
+                <select id="alunoCurso"
+                        required>
+
+                    <option value="">
+                        Selecione o curso
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="grupo-campo">
+
+                <label>Turma</label>
+
+                <select id="alunoTurma"
+                        required>
+
+                    <option value="">
+                        Selecione a turma
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="grupo-campo">
+
+                <label>Ano lectivo</label>
+
+                <select id="alunoAnoLectivo"
+                        required>
+
+                    <option value="">
+                        Selecione o ano lectivo
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div id="mensagemAluno"
+                 class="mensagem">
+            </div>
+
+
+            <button type="submit"
+                    class="botao-principal largura-total">
+                Cadastrar aluno
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- MODAL PROFESSOR -->
+<!-- ================================================= -->
+
+<div id="modalProfessor" class="modal">
+
+    <div class="modal-conteudo">
+
+        <button class="fechar-modal"
+                onclick="fecharModalProfessor()">
+            ×
+        </button>
+
+        <h2>Adicionar professor</h2>
+
+        <p class="subtitulo-modal">
+            Cadastre um novo professor.
+        </p>
+
+        <form id="formProfessor">
+
+            <div class="grupo-campo">
+
+                <label>Nome completo</label>
+
+                <input type="text"
+                       id="professorNome"
+                       required>
+
+            </div>
+
+
+            <div class="grupo-campo">
+
+                <label>Email</label>
+
+                <input type="email"
+                       id="professorEmail"
+                       required>
+
+            </div>
+
+
+            <div class="grupo-campo">
+
+                <label>Telefone</label>
+
+                <input type="text"
+                       id="professorTelefone"
+                       required>
+
+            </div>
+
+
+            <div class="grupo-campo">
+
+                <label>Disciplina</label>
+
+                <select id="professorDisciplina"
+                        required>
+
+                    <option value="">
+                        Selecione a disciplina
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div id="mensagemProfessor"
+                 class="mensagem">
+            </div>
+
+
+            <button type="submit"
+                    class="botao-principal largura-total">
+                Cadastrar professor
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- MODAL SECRETARIA -->
+<!-- ================================================= -->
+
+<div id="modalSecretaria" class="modal">
+
+    <div class="modal-conteudo">
+
+        <button class="fechar-modal"
+                onclick="fecharModalSecretaria()">
+            ×
+        </button>
+
+        <h2>Adicionar secretária</h2>
+
+        <p class="subtitulo-modal">
+            Cadastre um funcionário da secretaria.
+        </p>
+
+        <form id="formSecretaria">
+
+            <div class="grupo-campo">
+
+                <label>Nome completo</label>
+
+                <input type="text"
+                       id="secretariaNome"
+                       required>
+
+            </div>
+
+
+            <div class="grupo-campo">
+
+                <label>Email</label>
+
+                <input type="email"
+                       id="secretariaEmail"
+                       required>
+
+            </div>
+
+
+            <div class="grupo-campo">
+
+                <label>Telefone</label>
+
+                <input type="text"
+                       id="secretariaTelefone"
+                       required>
+
+            </div>
+
+
+            <div id="mensagemSecretaria"
+                 class="mensagem">
+            </div>
+
+
+            <button type="submit"
+                    class="botao-principal largura-total">
+                Cadastrar secretária
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- MODAL DISCIPLINA -->
+<!-- ================================================= -->
+
+<div id="modalDisciplina" class="modal">
+
+    <div class="modal-conteudo pequeno">
+
+        <button class="fechar-modal"
+                onclick="fecharModalDisciplina()">
+            ×
+        </button>
+
+        <h2>Adicionar disciplina</h2>
+
+        <div class="grupo-campo">
+
+            <label>Nome da disciplina</label>
+
+            <input type="text"
+                   id="disciplinaNome"
+                   placeholder="Ex.: Matemática">
+
+        </div>
+
+        <div id="mensagemDisciplina"
+             class="mensagem">
+        </div>
+
+        <button class="botao-principal largura-total"
+                onclick="adicionarDisciplina()">
+            Adicionar
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- MODAL TURMA -->
+<!-- ================================================= -->
+
+<div id="modalTurma" class="modal">
+
+    <div class="modal-conteudo">
+
+        <button class="fechar-modal"
+                onclick="fecharModalTurma()">
+            ×
+        </button>
+
+        <h2>Adicionar turma</h2>
+
+        <p class="subtitulo-modal">
+            Defina todos os critérios da turma.
+        </p>
+
+
+        <div class="grupo-campo">
+
+            <label>Nome da turma</label>
+
+            <input type="text"
+                   id="turmaNome"
+                   placeholder="Ex.: TI-10A">
+
+        </div>
+
+
+        <div class="grupo-campo">
+
+            <label>Sala</label>
+
+            <select id="turmaSala">
+
+                <option value="">
+                    Selecione a sala
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div class="grupo-campo">
+
+            <label>Curso</label>
+
+            <select id="turmaCurso">
+
+                <option value="">
+                    Selecione o curso
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div class="grupo-campo">
+
+            <label>Classe</label>
+
+            <select id="turmaClasse">
+
+                <option value="">
+                    Selecione a classe
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div class="grupo-campo">
+
+            <label>Período</label>
+
+            <select id="turmaPeriodo">
+
+                <option value="">
+                    Selecione o período
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div class="grupo-campo">
+
+            <label>Ano lectivo</label>
+
+            <select id="turmaAnoLectivo">
+
+                <option value="">
+                    Selecione o ano lectivo
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div id="mensagemTurma"
+             class="mensagem">
+        </div>
+
+
+        <button class="botao-principal largura-total"
+                onclick="adicionarTurma()">
+            Criar turma
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- MODAL CURSO -->
+<!-- ================================================= -->
+
+<div id="modalCurso" class="modal">
+
+    <div class="modal-conteudo pequeno">
+
+        <button class="fechar-modal"
+                onclick="fecharModalCurso()">
+            ×
+        </button>
+
+        <h2>Adicionar curso</h2>
+
+        <div class="grupo-campo">
+
+            <label>Nome do curso</label>
+
+            <input type="text"
+                   id="cursoNome"
+                   placeholder="Nome do curso">
+
+        </div>
+
+        <div id="mensagemCurso"
+             class="mensagem">
+        </div>
+
+        <button class="botao-principal largura-total"
+                onclick="adicionarCurso()">
+            Adicionar curso
+        </button>
+
+    </div>
+
+</div>
+
+
+<div id="notificacaoAdmin"
+     class="notificacao-admin">
+</div>
+
+
+<script src="../js/admin.js"></script>
+
+</body>
+</html>

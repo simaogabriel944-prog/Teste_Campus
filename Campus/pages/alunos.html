@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Painel do Aluno | Campus IPNK</title>
+
+    <link rel="stylesheet" href="../css/aluno.css">
+</head>
+
+<body>
+
+<aside class="sidebar">
+
+    <div class="logo">
+
+        <img
+            src="../assets/Img/img.ipnk/1791492867947.jpg"
+            alt="Logo Campus IPNK"
+        >
+
+        <div>
+            <h2>Campus IPNK</h2>
+            <p>Área do Aluno</p>
+        </div>
+
+    </div>
+
+
+    <nav class="menu-aluno">
+
+        <button class="menu-item active"
+                onclick="mostrarPagina('inicio', this)">
+            <span>🏠</span>
+            <label>Início</label>
+        </button>
+
+
+        <button class="menu-item"
+                onclick="mostrarPagina('perfil', this)">
+            <span>👤</span>
+            <label>Meu Perfil</label>
+        </button>
+
+
+        <button class="menu-item"
+                onclick="mostrarPagina('disciplinas', this)">
+            <span>📚</span>
+            <label>Disciplinas</label>
+        </button>
+
+
+        <button class="menu-item"
+                onclick="mostrarPagina('notas', this)">
+            <span>📝</span>
+            <label>Notas</label>
+        </button>
+
+
+        <button class="menu-item"
+                onclick="mostrarPagina('faltas', this)">
+            <span>🚫</span>
+            <label>Faltas</label>
+        </button>
+
+
+        <button class="menu-item"
+                onclick="mostrarPagina('horario', this)">
+            <span>📅</span>
+            <label>Horário</label>
+        </button>
+
+
+        <button class="menu-item"
+                onclick="mostrarPagina('informacoes', this)">
+            <span>📢</span>
+            <label>Informações</label>
+        </button>
+
+
+        <button class="menu-item"
+                onclick="mostrarPagina('pedidos', this)">
+            <span>💬</span>
+            <label>Pedidos e Reclamações</label>
+        </button>
+
+    </nav>
+
+
+    <button class="btn-sair" onclick="sair()">
+        🚪 Sair
+    </button>
+
+</aside>
+
+
+
+<!-- =====================================================
+     CONTEÚDO PRINCIPAL
+===================================================== -->
+
+<main class="conteudo">
+
+
+<header class="topbar">
+
+    <div class="top-info">
+
+        <p>Campus IPNK • Área do Aluno</p>
+
+        <h1 id="nomeAluno">
+            Aluno
+        </h1>
+
+    </div>
+
+
+    <div class="perfil-topo">
+
+        <div class="avatar-topo">
+
+            <img id="fotoAlunoTopo"
+                 src=""
+                 alt="Foto do aluno">
+
+        </div>
+
+
+        <div>
+
+            <strong id="nomeAlunoTopo">
+                Aluno
+            </strong>
+
+            <span>
+                Aluno
+            </span>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     INÍCIO
+===================================================== -->
+
+<section id="inicio" class="pagina ativa">
+
+    <div class="titulo-pagina">
+
+        <div>
+            <span class="tag">PAINEL ACADÉMICO</span>
+
+            <h2>Resumo académico</h2>
+
+            <p>
+                Acompanhe o que está a acontecer esta semana
+                e prepare-se para as próximas aulas.
+            </p>
+        </div>
+
+    </div>
+
+
+
+    <!-- CARDS -->
+
+    <div class="cards">
+
+        <div class="card">
+
+            <div class="icone azul">
+                📚
+            </div>
+
+            <div>
+                <span>Disciplinas</span>
+                <strong id="totalDisciplinas">6</strong>
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icone amarelo">
+                📝
+            </div>
+
+            <div>
+                <span>Média geral</span>
+                <strong id="mediaAluno">--</strong>
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icone vermelho">
+                🚫
+            </div>
+
+            <div>
+                <span>Total de faltas</span>
+                <strong id="totalFaltas">0</strong>
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icone verde">
+                📅
+            </div>
+
+            <div>
+                <span>Ano lectivo</span>
+                <strong id="anoAluno">2026</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- SEMANA -->
+
+    <div class="secao">
+
+        <div class="cabecalho-secao">
+
+            <div>
+                <span class="mini-titulo">
+                    PRÓXIMAS AULAS
+                </span>
+
+                <h3>
+                    Previsão da semana
+                </h3>
+
+                <p>
+                    Prepare antecipadamente os conteúdos das próximas aulas.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div id="previsaoSemana"
+             class="previsao-grid">
+
+            <!-- preenchido pelo JS -->
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ESTUDAR -->
+
+    <div class="secao">
+
+        <div class="cabecalho-secao">
+
+            <div>
+                <span class="mini-titulo">
+                    PREPARAÇÃO
+                </span>
+
+                <h3>
+                    Conteúdos para estudar
+                </h3>
+
+                <p>
+                    Reveja matérias anteriores e prepare-se para as provas.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div id="materiasEstudo"
+             class="estudo-grid">
+
+            <!-- preenchido pelo JS -->
+
+        </div>
+
+    </div>
+
+
+
+    <!-- AVISO -->
+
+    <div class="aviso">
+
+        <div class="aviso-icone">
+            💡
+        </div>
+
+        <div>
+
+            <h3>
+                Organize os seus estudos
+            </h3>
+
+            <p>
+                Consulte as matérias passadas, prepare as próximas aulas
+                e acompanhe o seu desempenho académico.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PERFIL
+===================================================== -->
+
+<section id="perfil" class="pagina">
+
+    <div class="titulo-pagina">
+
+        <div>
+            <span class="tag">CONTA</span>
+
+            <h2>Meu Perfil</h2>
+
+            <p>
+                Consulte e atualize os seus dados pessoais.
+            </p>
+        </div>
+
+    </div>
+
+
+
+    <div class="perfil-layout">
+
+
+        <!-- FOTO -->
+
+        <div class="foto-card">
+
+            <div class="foto-grande">
+
+                <img id="fotoPerfil"
+                     src=""
+                     alt="Foto de perfil">
+
+            </div>
+
+
+            <h3 id="nomeFoto">
+                Aluno
+            </h3>
+
+            <p>
+                Perfil do aluno
+            </p>
+
+
+            <label class="botao-foto">
+
+                📷 Alterar foto
+
+                <input
+                    type="file"
+                    id="inputFoto"
+                    accept="image/*"
+                    hidden
+                >
+
+            </label>
+
+        </div>
+
+
+
+        <!-- DADOS -->
+
+        <div class="dados-card">
+
+            <h3>
+                Dados pessoais
+            </h3>
+
+
+            <div class="campo">
+
+                <label>Nome completo</label>
+
+                <input
+                    type="text"
+                    id="perfilNome"
+                    disabled
+                >
+
+            </div>
+
+
+            <div class="linha-campos">
+
+                <div class="campo">
+
+                    <label>Data de nascimento</label>
+
+                    <input
+                        type="text"
+                        id="perfilNascimento"
+                        disabled
+                    >
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label>Género</label>
+
+                    <input
+                        type="text"
+                        id="perfilGenero"
+                        disabled
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="campo">
+
+                <label>Matrícula</label>
+
+                <input
+                    type="text"
+                    id="perfilMatricula"
+                    disabled
+                >
+
+            </div>
+
+
+            <div class="linha-campos">
+
+                <div class="campo">
+
+                    <label>E-mail</label>
+
+                    <input
+                        type="email"
+                        id="perfilEmail"
+                    >
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label>Telefone</label>
+
+                    <input
+                        type="text"
+                        id="perfilTelefone"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="linha-campos">
+
+                <div class="campo">
+
+                    <label>Classe</label>
+
+                    <input
+                        type="text"
+                        id="perfilClasse"
+                        disabled
+                    >
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label>Turma</label>
+
+                    <input
+                        type="text"
+                        id="perfilTurma"
+                        disabled
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="linha-campos">
+
+                <div class="campo">
+
+                    <label>Curso</label>
+
+                    <input
+                        type="text"
+                        id="perfilCurso"
+                        disabled
+                    >
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label>Ano lectivo</label>
+
+                    <input
+                        type="text"
+                        id="perfilAno"
+                        disabled
+                    >
+
+                </div>
+
+            </div>
+
+
+            <button
+                class="botao-principal"
+                onclick="guardarPerfil()">
+
+                💾 Guardar alterações
+
+            </button>
+
+
+            <p id="mensagemPerfil"
+               class="mensagem">
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     DISCIPLINAS
+===================================================== -->
+
+<section id="disciplinas" class="pagina">
+
+    <div class="titulo-pagina">
+
+        <div>
+
+            <span class="tag">
+                APRENDIZAGEM
+            </span>
+
+            <h2>
+                Minhas disciplinas
+            </h2>
+
+            <p>
+                Escolha uma disciplina para entrar no ambiente de aprendizagem.
+            </p>
+
+        </div>
+
+
+        <button
+            class="botao-amarelo"
+            onclick="abrirAdicionarDisciplina()">
+
+            + Adicionar disciplina
+
+        </button>
+
+    </div>
+
+
+    <div id="listaDisciplinas"
+         class="disciplinas-grid">
+
+        <!-- preenchido pelo JS -->
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     ÁREA DE APRENDIZAGEM
+===================================================== -->
+
+<section id="aprendizagem" class="pagina">
+
+    <button
+        class="voltar"
+        onclick="mostrarPagina('disciplinas')">
+
+        ← Voltar para disciplinas
+
+    </button>
+
+
+    <div class="curso-topo">
+
+        <div>
+
+            <span class="tag">
+                APRENDIZAGEM
+            </span>
+
+            <h2 id="nomeDisciplina">
+                Disciplina
+            </h2>
+
+            <p id="descricaoDisciplina">
+                Ambiente de estudo.
+            </p>
+
+        </div>
+
+
+        <div class="progresso">
+
+            <span>
+                Progresso
+            </span>
+
+            <strong id="progressoTexto">
+                0%
+            </strong>
+
+            <div class="barra">
+                <div id="barraProgresso"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- MÓDULOS -->
+
+    <div class="modulos">
+
+        <div class="modulo ativo">
+
+            <span class="numero">
+                1
+            </span>
+
+            <div>
+
+                <h3>
+                    Introdução
+                </h3>
+
+                <p>
+                    Conheça os conceitos fundamentais.
+                </p>
+
+            </div>
+
+            <button onclick="iniciarAula(1)">
+                Estudar
+            </button>
+
+        </div>
+
+
+        <div class="modulo">
+
+            <span class="numero">
+                2
+            </span>
+
+            <div>
+
+                <h3>
+                    Conceitos principais
+                </h3>
+
+                <p>
+                    Desenvolva os conhecimentos essenciais.
+                </p>
+
+            </div>
+
+            <button onclick="iniciarAula(2)">
+                Estudar
+            </button>
+
+        </div>
+
+
+        <div class="modulo">
+
+            <span class="numero">
+                3
+            </span>
+
+            <div>
+
+                <h3>
+                    Exercícios
+                </h3>
+
+                <p>
+                    Teste os seus conhecimentos.
+                </p>
+
+            </div>
+
+            <button onclick="iniciarAula(3)">
+                Praticar
+            </button>
+
+        </div>
+
+
+        <div class="modulo">
+
+            <span class="numero">
+                4
+            </span>
+
+            <div>
+
+                <h3>
+                    Preparação para prova
+                </h3>
+
+                <p>
+                    Revise os conteúdos antes da avaliação.
+                </p>
+
+            </div>
+
+            <button onclick="iniciarAula(4)">
+                Preparar
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ÁREA DA AULA -->
+
+    <div id="areaAula"
+         class="area-aula">
+
+        <h3>
+            Selecione uma aula
+        </h3>
+
+        <p>
+            Escolha um módulo acima para começar a estudar.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     NOTAS
+===================================================== -->
+
+<section id="notas" class="pagina">
+
+    <div class="titulo-pagina">
+
+        <div>
+
+            <span class="tag">
+                DESEMPENHO
+            </span>
+
+            <h2>
+                Minhas notas
+            </h2>
+
+            <p>
+                Consulte as suas notas e envie reclamações quando necessário.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="tabela-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        Disciplina
+                    </th>
+
+                    <th>
+                        1º Trim.
+                    </th>
+
+                    <th>
+                        2º Trim.
+                    </th>
+
+                    <th>
+                        3º Trim.
+                    </th>
+
+                    <th>
+                        Média
+                    </th>
+
+                    <th>
+                        Ação
+                    </th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody id="tabelaNotas">
+
+                <!-- preenchido pelo JS -->
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FALTAS
+===================================================== -->
+
+<section id="faltas" class="pagina">
+
+    <div class="titulo-pagina">
+
+        <div>
+
+            <span class="tag">
+                FREQUÊNCIA
+            </span>
+
+            <h2>
+                Minhas faltas
+            </h2>
+
+            <p>
+                Consulte as faltas registadas em cada disciplina.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="resumo-faltas">
+
+        <div class="falta-resumo">
+
+            <span>
+                Total
+            </span>
+
+            <strong id="faltasTotal">
+                0
+            </strong>
+
+        </div>
+
+
+        <div class="falta-resumo">
+
+            <span>
+                Justificadas
+            </span>
+
+            <strong id="faltasJustificadas">
+                0
+            </strong>
+
+        </div>
+
+
+        <div class="falta-resumo">
+
+            <span>
+                Não justificadas
+            </span>
+
+            <strong id="faltasNaoJustificadas">
+                0
+            </strong>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="tabela-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        Disciplina
+                    </th>
+
+                    <th>
+                        Total
+                    </th>
+
+                    <th>
+                        Justificadas
+                    </th>
+
+                    <th>
+                        Não justificadas
+                    </th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody id="tabelaFaltas">
+
+                <!-- preenchido pelo JS -->
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     HORÁRIO
+===================================================== -->
+
+<section id="horario" class="pagina">
+
+    <div class="titulo-pagina">
+
+        <div>
+
+            <span class="tag">
+                ORGANIZAÇÃO
+            </span>
+
+            <h2>
+                Meu horário
+            </h2>
+
+            <p>
+                Consulte e personalize o seu horário.
+            </p>
+
+        </div>
+
+
+        <button
+            class="botao-amarelo"
+            onclick="editarHorario()">
+
+            ⚙️ Configurar horário
+
+        </button>
+
+    </div>
+
+
+    <div class="tabela-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        Hora
+                    </th>
+
+                    <th>
+                        Segunda
+                    </th>
+
+                    <th>
+                        Terça
+                    </th>
+
+                    <th>
+                        Quarta
+                    </th>
+
+                    <th>
+                        Quinta
+                    </th>
+
+                    <th>
+                        Sexta
+                    </th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody id="tabelaHorario">
+
+                <!-- preenchido pelo JS -->
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     INFORMAÇÕES
+===================================================== -->
+
+<section id="informacoes" class="pagina">
+
+    <div class="titulo-pagina">
+
+        <div>
+
+            <span class="tag">
+                COMUNICAÇÃO
+            </span>
+
+            <h2>
+                Informações da escola
+            </h2>
+
+            <p>
+                Comunicados enviados pelos professores ou pela Secretaria.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div id="listaInformacoes"
+         class="informacoes-lista">
+
+        <!-- preenchido pelo JS -->
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PEDIDOS E RECLAMAÇÕES
+===================================================== -->
+
+<section id="pedidos" class="pagina">
+
+    <div class="titulo-pagina">
+
+        <div>
+
+            <span class="tag">
+                ATENDIMENTO
+            </span>
+
+            <h2>
+                Pedidos e reclamações
+            </h2>
+
+            <p>
+                Envie uma questão e acompanhe o estado do seu pedido.
+            </p>
+
+        </div>
+
+
+        <button
+            class="botao-amarelo"
+            onclick="abrirNovoPedido()">
+
+            + Novo pedido
+
+        </button>
+
+    </div>
+
+
+    <div id="listaPedidos"
+         class="pedidos-lista">
+
+        <!-- preenchido pelo JS -->
+
+    </div>
+
+</section>
+
+</main>
+
+
+
+<!-- =====================================================
+     MODAL — ADICIONAR DISCIPLINA
+===================================================== -->
+
+<div id="modalDisciplina"
+     class="modal">
+
+    <div class="modal-caixa">
+
+        <button
+            class="fechar"
+            onclick="fecharModal('modalDisciplina')">
+
+            ×
+
+        </button>
+
+
+        <span class="tag">
+            DISCIPLINAS
+        </span>
+
+        <h2>
+            Adicionar disciplina
+        </h2>
+
+        <p>
+            Adicione uma disciplina à sua área pessoal de estudos.
+        </p>
+
+
+        <select id="novaDisciplina">
+
+            <option value="">
+                Escolha uma disciplina
+            </option>
+
+            <option value="Matemática">
+                Matemática
+            </option>
+
+            <option value="Física">
+                Física
+            </option>
+
+            <option value="Química">
+                Química
+            </option>
+
+            <option value="TLP">
+                TLP
+            </option>
+
+            <option value="Inglês">
+                Inglês
+            </option>
+
+            <option value="Eletrotecnia">
+                Eletrotecnia
+            </option>
+
+        </select>
+
+
+        <button
+            class="botao-principal"
+            onclick="adicionarDisciplina()">
+
+            Adicionar
+
+        </button>
+
+
+        <p id="mensagemDisciplina"
+           class="mensagem">
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     MODAL — RECLAMAÇÃO DE NOTA
+===================================================== -->
+
+<div id="modalNota"
+     class="modal">
+
+    <div class="modal-caixa">
+
+        <button
+            class="fechar"
+            onclick="fecharModal('modalNota')">
+
+            ×
+
+        </button>
+
+
+        <span class="tag">
+            RECLAMAÇÃO DE NOTA
+        </span>
+
+        <h2 id="disciplinaReclamacao">
+            Disciplina
+        </h2>
+
+
+        <p>
+            Explique ao professor ou à Secretaria o motivo
+            da sua reclamação.
+        </p>
+
+
+        <textarea
+            id="textoReclamacao"
+            placeholder="Escreva a sua reclamação..."
+        ></textarea>
+
+
+        <button
+            class="botao-principal"
+            onclick="enviarReclamacaoNota()">
+
+            Enviar reclamação
+
+        </button>
+
+
+        <p id="mensagemReclamacao"
+           class="mensagem">
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     MODAL — NOVO PEDIDO
+===================================================== -->
+
+<div id="modalPedido"
+     class="modal">
+
+    <div class="modal-caixa">
+
+        <button
+            class="fechar"
+            onclick="fecharModal('modalPedido')">
+
+            ×
+
+        </button>
+
+
+        <span class="tag">
+            ATENDIMENTO
+        </span>
+
+        <h2>
+            Novo pedido
+        </h2>
+
+
+        <label>
+            Destinatário
+        </label>
+
+        <select id="destinatarioPedido">
+
+            <option value="Professor">
+                Professor
+            </option>
+
+            <option value="Secretaria">
+                Secretaria
+            </option>
+
+        </select>
+
+
+        <label>
+            Assunto
+        </label>
+
+        <input
+            type="text"
+            id="assuntoPedido"
+            placeholder="Assunto do pedido"
+        >
+
+
+        <label>
+            Mensagem
+        </label>
+
+        <textarea
+            id="mensagemPedido"
+            placeholder="Escreva a sua mensagem..."
+        ></textarea>
+
+
+        <button
+            class="botao-principal"
+            onclick="enviarPedido()">
+
+            Enviar pedido
+
+        </button>
+
+
+        <p id="mensagemPedidoStatus"
+           class="mensagem">
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<script src="../js/alunos.js"></script>
+
+</body>
+</html>

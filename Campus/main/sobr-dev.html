@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça a equipa responsável pelo desenvolvimento do Campus IPNK.">
+    <title>Quem Somos | Campus IPNK</title>
+    <link rel="stylesheet" href="../css/quem.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="logo">
+            <img src="../assets/Img/img.ipnk/1791492867947.jpg" alt="Logo IPNK">
+            <div class="log-name">
+                <h1>Campus IPNK</h1>
+                <p>Instituto Politecnico Sambizanga</p>
+            </div>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav class="nav" id="menuMobile">
+            <a href="index.html">Início</a>
+            <a href="noticias.html">Sobre</a>
+            <a href="cursos.html">Cursos</a>
+            <a href="professores.html">Professores</a>
+            <a href="noticias.html">Informações</a>
+            <a href="sobr-dev.html" class="ativo">Quem somos</a>
+            <a href="login.html" class="btn-entrar">Entrar</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- DESTAQUE -->
+        <section class="hero-dev">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content reveal">
+                <span class="mini-titulo">CAMPUS IPNK · A NOSSA EQUIPA</span>
+                <h2>Por trás da tecnologia,<br><span>existem pessoas.</span></h2>
+                <p>
+                    Conheça as pessoas que trabalham para tornar o Campus IPNK
+                    uma experiência digital mais próxima, moderna e acessível.
+                </p>
+
+                <a href="#equipa" class="btn-principal">
+                    Conhecer a equipa <i class="fas fa-arrow-down"></i>
+                </a>
+            </div>
+
+            <div class="hero-decor decor-1"></div>
+            <div class="hero-decor decor-2"></div>
+        </section>
+
+        <!-- SOBRE O PROJETO -->
+        <section class="sobre-projeto reveal">
+            <div class="sobre-texto">
+                <span class="mini-titulo">O NOSSO PROJETO</span>
+                <h2>Uma escola mais conectada.</h2>
+                <p>
+                    O Campus IPNK é um projeto digital desenvolvido para aproximar
+                    a comunidade escolar do Instituto Politecnico Sambizanga.
+                </p>
+                <p>
+                    A plataforma procura facilitar o acesso às informações da escola,
+                    apresentar os seus cursos e disponibilizar ferramentas digitais
+                    de apoio à comunidade académica.
+                </p>
+            </div>
+
+            <div class="sobre-destaque">
+                <div class="destaque-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h3>Campus IPNK</h3>
+                <p>Tecnologia ao serviço da educação.</p>
+                <div class="linha-amarela"></div>
+            </div>
+        </section>
+
+        <!-- EQUIPA -->
+        <section class="equipa-section" id="equipa">
+            <div class="section-heading reveal">
+                <span class="mini-titulo">AS PESSOAS POR TRÁS DO PROJETO</span>
+                <h2>Conheça a nossa <span>equipa</span></h2>
+                <p>
+                    Cada membro contribui para o desenvolvimento e crescimento
+                    do Campus IPNK.
+                </p>
+            </div>
+
+            <!-- PESQUISA E FILTROS -->
+            <div class="equipa-controlos reveal">
+                <div class="pesquisa-equipa">
+                    <i class="fas fa-search"></i>
+                    <input
+                        type="text"
+                        id="pesquisaMembro"
+                        placeholder="Pesquisar membro da equipa..."
+                        aria-label="Pesquisar membro"
+                    >
+                </div>
+
+                <div class="filtros-equipa">
+                    <button class="filtro-btn ativo" data-filtro="todos">Todos</button>
+                    <button class="filtro-btn" data-filtro="principal">Principal</button>
+                    <button class="filtro-btn" data-filtro="equipa">Equipa</button>
+                </div>
+            </div>
+
+
+            <div class="equipa-grid" id="equipaGrid">
+
+                <article class="membro-card reveal"
+                    data-nome="Gabriel Simão"
+                    data-categoria="principal"
+                    data-funcao="Desenvolvedor principal"
+                    data-foto="../assets/Img/dev.sobre/IMG-20250731-WA0020.jpg"
+                    data-descricao="Responsável principal pelo desenvolvimento e organização do projeto Campus IPNK.">
+
+                    <div class="membro-foto">
+                        <img src="../assets/Img/dev.sobre/motion_photo_6372555000912785274.jpg"
+                             alt="Fotografia de Gabriel Simão"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="foto-reserva">
+                            <i class="fas fa-user"></i>
+                            <span>Foto de Gabriel</span>
+                        </div>
+                        <span class="membro-numero">01</span>
+                    </div>
+
+                    <div class="membro-info">
+                        <span class="membro-funcao">DESENVOLVEDOR PRINCIPAL</span>
+                        <h3>Gabriel Simão</h3>
+                        <p>Responsável principal pelo desenvolvimento do Campus IPNK.</p>
+                        <button class="btn-perfil" type="button">
+                            Conhecer membro <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="membro-card reveal"
+                    data-nome="José João"
+                    data-categoria="equipa"
+                    data-funcao="Equipa de desenvolvimento"
+                    data-foto="../assets/Img/devs/jose-joao.jpg"
+                    data-descricao="Membro da equipa de desenvolvimento do projeto Campus IPNK.">
+
+                    <div class="membro-foto">
+                        <img src="../assets/Img/dev.sobre/IMG-20250731-WA0020.jpg"
+                             alt="Fotografia de José João"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="foto-reserva">
+                            <i class="fas fa-user"></i>
+                            <span>Foto de José</span>
+                        </div>
+                        <span class="membro-numero">02</span>
+                    </div>
+
+                    <div class="membro-info">
+                        <span class="membro-funcao">EQUIPA DE DESENVOLVIMENTO</span>
+                        <h3>José João</h3>
+                        <p>Responsável principal pelo desenvolvimento do Campus IPNK.</p>
+                        <button class="btn-perfil" type="button">
+                            Conhecer membro <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="membro-card reveal"
+                    data-nome="Geraldo Baltazar"
+                    data-categoria="equipa"
+                    data-funcao="Equipa de desenvolvimento"
+                    data-foto="../assets/Img/dev.sobre/IMG-20261007-WA0099.jpg"
+                    data-descricao="Membro da equipa de desenvolvimento do projeto Campus IPNK.">
+
+                    <div class="membro-foto">
+                        <img src="../assets/Img/dev.sobre/IMG-20261007-WA0099.jpg"
+                             alt="Fotografia de Geraldo Baltazar"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="foto-reserva">
+                            <i class="fas fa-user"></i>
+                            <span>Foto de Geraldo</span>
+                        </div>
+                        <span class="membro-numero">03</span>
+                    </div>
+
+                    <div class="membro-info">
+                        <span class="membro-funcao">EQUIPA DE DESENVOLVIMENTO</span>
+                        <h3>Geraldo Baltazar</h3>
+                        <p>Membro da equipa responsável pelo slide.</p>
+                        <button class="btn-perfil" type="button">
+                            Conhecer membro <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="membro-card reveal"
+                    data-nome="Carla Susso"
+                    data-categoria="equipa"
+                    data-funcao="Equipa de desenvolvimento"
+                    data-foto="../assets/Img/devs/carla-susso.jpg"
+                    data-descricao="Membro da equipa de desenvolvimento do projeto Campus IPNK.">
+
+                    <div class="membro-foto">
+                        <img src="../assets/Img/dev.sobre/IMG-20261007-WA0123.jpg"
+                             alt="Fotografia de Carla Susso"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="foto-reserva">
+                            <i class="fas fa-user"></i>
+                            <span>Foto de Carla</span>
+                        </div>
+                        <span class="membro-numero">04</span>
+                    </div>
+
+                    <div class="membro-info">
+                        <span class="membro-funcao">EQUIPA DE DESENVOLVIMENTO</span>
+                        <h3>Carla Susso</h3>
+                        <p>Membro da equipa responsável pelo Relatorio campus IPNK.</p>
+                        <button class="btn-perfil" type="button">
+                            Conhecer membro <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="membro-card reveal"
+                    data-nome="Maria Povas"
+                    data-categoria="equipa"
+                    data-funcao="Equipa de desenvolvimento"
+                    data-foto="../assets/Img/devs/maria-povas.jpg"
+                    data-descricao="Membro da equipa de desenvolvimento do projeto Campus IPNK.">
+
+                    <div class="membro-foto">
+                        <img src="../assets/Img/dev.sobre/IMG_20251107_131237.jpg"
+                             alt="Fotografia de Maria Povas"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="foto-reserva">
+                            <i class="fas fa-user"></i>
+                            <span>Foto de Maria</span>
+                        </div>
+                        <span class="membro-numero">05</span>
+                    </div>
+
+                    <div class="membro-info">
+                        <span class="membro-funcao">EQUIPA DE DESENVOLVIMENTO</span>
+                        <h3>Maria Povas</h3>
+                        <p>Membro da equipa responsável pelo slide.</p>
+                        <button class="btn-perfil" type="button">
+                            Conhecer membro <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="sem-resultados" id="semResultados">
+                Não foi encontrado nenhum membro com esse nome.
+            </p>
+        </section>
+
+        
+        <section class="tecnologia-section reveal">
+            <div class="tecnologia-texto">
+                <span class="mini-titulo">DESENVOLVIMENTO</span>
+                <h2>Tecnologia com um propósito.</h2>
+                <p>
+                    O Campus IPNK é construído com ferramentas de desenvolvimento
+                    web para oferecer uma experiência simples, organizada e acessível.
+                </p>
+            </div>
+
+            <div class="tecnologia-itens">
+                <div class="tecnologia-item">
+                    <i class="fab fa-html5"></i>
+                    <span>HTML</span>
+                </div>
+                <div class="tecnologia-item">
+                    <i class="fab fa-css3-alt"></i>
+                    <span>CSS</span>
+                </div>
+                <div class="tecnologia-item">
+                    <i class="fab fa-js"></i>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- MENSAGEM FINAL -->
+        <section class="mensagem-final reveal">
+            <div class="mensagem-conteudo">
+                <i class="fas fa-graduation-cap"></i>
+                <h2>O futuro da educação também é digital.</h2>
+                <p>
+                    Campus IPNK — aproximando a escola, os alunos e a tecnologia.
+                </p>
+                <a href="index.html" class="btn-principal">
+                    Voltar ao início <i class="fas fa-home"></i>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- JANELA DE PERFIL -->
+    <div class="modal-perfil" id="modalPerfil" aria-hidden="true">
+        <div class="modal-conteudo">
+            <button class="fechar-modal" id="fecharModal" aria-label="Fechar">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <div class="modal-foto">
+                <img id="modalFoto" src="" alt="Fotografia do membro">
+                <div id="modalFotoReserva" class="foto-reserva">
+                    <i class="fas fa-user"></i>
+                    <span>Fotografia por adicionar</span>
+                </div>
+            </div>
+
+            <div class="modal-dados">
+                <span class="mini-titulo">MEMBRO DA EQUIPA</span>
+                <h2 id="modalNome"></h2>
+                <h4 id="modalFuncao"></h4>
+                <p id="modalDescricao"></p>
+            </div>
+        </div>
+    </div>
+
+    
+    <footer class="footer">
+        <div class="footer-conteudo">
+            <div>
+                <h3>Campus IPNK</h3>
+                <p>Instituto Politecnico Sambizanga</p>
+            </div>
+
+            <p class="footer-copy">
+                © <span id="anoAtual"></span> Campus IPNK. Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <button id="voltarTopo" class="voltar-topo" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="../js/quem.js"></script>
+</body>
+</html>

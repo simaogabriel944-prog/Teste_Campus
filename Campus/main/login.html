@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus IPNK - Entrar</title>
+
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+
+<body>
+
+<div class="auth-container" id="authContainer">
+
+    <div class="forms-area">
+
+        <!-- ==================== LOGIN ==================== -->
+        <div class="form-wrapper login-wrapper">
+
+            <div class="form-content">
+
+                <div class="form-logo">
+                    <img src="../assets/Img/img.ipnk/1791492867947.jpg"
+                         alt="Logo Campus IPNK">
+                </div>
+
+                <h2>Bem-vindo de volta</h2>
+
+                <p class="form-description">
+                    Entre na sua conta do Campus IPNK
+                </p>
+
+
+                <form id="loginForm">
+
+                    <!-- TIPO DE CONTA -->
+                    <div class="input-group">
+                        <label for="tipoConta">Tipo de conta</label>
+
+                        <select id="tipoConta" required>
+                            <option value="">Selecione o tipo de conta</option>
+                            <option value="aluno">Aluno</option>
+                            <option value="professor">Professor</option>
+                            <option value="secretaria">Secretária</option>
+                            <option value="admin">Administrador</option>
+                        </select>
+                    </div>
+
+
+                    <!-- UTILIZADOR -->
+                    <div class="input-group">
+
+                        <label for="nomeUtilizador">
+                            Nome de utilizador
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nomeUtilizador"
+                            placeholder="Digite o seu nome"
+                            autocomplete="username"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- SENHA -->
+                    <div class="input-group password-group">
+
+                        <label for="password">
+                            Palavra-passe
+                        </label>
+
+                        <div class="password-box">
+
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="Digite a sua palavra-passe"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                id="togglePassword"
+                                class="toggle-password">
+                                👁
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- OPÇÕES -->
+                    <div class="login-options">
+
+                        <label class="remember">
+                            <input type="checkbox" id="lembrarMe">
+                            <span>Lembrar-me</span>
+                        </label>
+
+                        <button
+                            type="button"
+                            id="esqueciSenha"
+                            class="link-button">
+                            Esqueci a senha
+                        </button>
+
+                    </div>
+
+
+                    <!-- MENSAGEM -->
+                    <div
+                        id="mensagemLogin"
+                        class="message"
+                        aria-live="polite">
+                    </div>
+
+
+                    <!-- BOTÃO -->
+                    <button
+                        type="submit"
+                        class="main-button">
+                        Entrar
+                    </button>
+
+
+                    <!-- CADASTRO -->
+                    <div class="register-link">
+
+                        <span>Ainda não possui uma conta?</span>
+
+                        <button
+                            type="button"
+                            id="abrirCadastro"
+                            class="link-button register-button">
+                            Criar conta
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+
+
+
+        <!-- ==================== CADASTRO ==================== -->
+        <div class="form-wrapper cadastro-wrapper">
+
+            <div class="form-content">
+
+                <div class="form-logo">
+                    <img src="../assets/Img/img.ipnk/1791492867947.jpg"
+                         alt="Logo Campus IPNK">
+                </div>
+
+                <h2>Criar conta de aluno</h2>
+
+                <p class="form-description">
+                    Registe-se no Campus IPNK
+                </p>
+
+
+                <form id="cadastroForm">
+
+                    <!-- ======================================
+                         DADOS PESSOAIS
+                    ======================================= -->
+
+                    <div class="section-title">
+                        Dados pessoais
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="nomeCadastro">
+                            Nome completo
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nomeCadastro"
+                            placeholder="Ex.: Gabriel Simão"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-row">
+
+                        <div class="input-group">
+
+                            <label for="dataNascimento">
+                                Data de nascimento
+                            </label>
+
+                            <input
+                                type="date"
+                                id="dataNascimento"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <label for="generoCadastro">
+                                Género
+                            </label>
+
+                            <select id="generoCadastro" required>
+
+                                <option value="">
+                                    Selecionar
+                                </option>
+
+                                <option value="Masculino">
+                                    Masculino
+                                </option>
+
+                                <option value="Feminino">
+                                    Feminino
+                                </option>
+
+                                
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- ======================================
+                         DADOS ESCOLARES
+                    ======================================= -->
+
+                    <div class="section-title">
+                        Dados escolares
+                    </div>
+
+
+                    <div class="input-row">
+
+                        <div class="input-group">
+
+                            <label for="matriculaCadastro">
+                                Nº de matrícula
+                            </label>
+
+                            <input
+                                type="text"
+                                id="matriculaCadastro"
+                                placeholder="Ex.: IPNK2026001"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <label for="anoLectivo">
+                                Ano lectivo
+                            </label>
+
+                            <select id="anoLectivo" required>
+
+                                <option value="">
+                                    Selecionar
+                                </option>
+
+                                <option value="2026">
+                                    2026
+                                </option>
+
+                                <option value="2027">
+                                    2027
+                                </option>
+
+                                <option value="2028">
+                                    2028
+                                </option>
+
+                                <option value="2029">
+                                    2029
+                                </option>
+
+                                <option value="2030">
+                                    2030
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-row">
+
+                        <div class="input-group">
+
+                            <label for="classeCadastro">
+                                Classe
+                            </label>
+
+                            <select id="classeCadastro" required>
+
+                                <option value="">
+                                    Selecionar classe
+                                </option>
+
+                                <option value="10ª">
+                                    10ª classe
+                                </option>
+
+                                <option value="11ª">
+                                    11ª classe
+                                </option>
+
+                                <option value="12ª">
+                                    12ª classe
+                                </option>
+
+                                <option value="13ª">
+                                    13ª classe
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <label for="cursoCadastro">
+                                Curso
+                            </label>
+
+                            <select id="cursoCadastro" required>
+
+                                <option value="">
+                                    Selecionar curso
+                                </option>
+
+                                <option value="Informática">
+                                    Informática
+                                </option>
+
+                                <option value="Frio e Climatização">
+                                    Frio e Climatização
+                                </option>
+
+                                <option value="Eletrecidade">
+                                    Eletrecidade
+                                </option>
+
+                                <option value="Electromecanica">
+                                    Electromecânica
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="turmaCadastro">
+                            Turma
+                        </label>
+
+                        <input
+                            type="text"
+                            id="turmaCadastro"
+                            placeholder="Ex.: A"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <!-- ======================================
+                         CONTACTO
+                    ======================================= -->
+
+                    <div class="section-title">
+                        Contacto
+                    </div>
+
+
+                    <div class="input-row">
+
+                        <div class="input-group">
+
+                            <label for="emailCadastro">
+                                E-mail
+                            </label>
+
+                            <input
+                                type="email"
+                                id="emailCadastro"
+                                placeholder="exemplo@email.com"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <label for="telefoneCadastro">
+                                Telefone
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="telefoneCadastro"
+                                placeholder="Ex.: 9XX XXX XXX"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- ======================================
+                         ACESSO
+                    ======================================= -->
+
+                    <div class="section-title">
+                        Dados de acesso
+                    </div>
+
+
+                    <div class="input-group password-group">
+
+                        <label for="senhaCadastro">
+                            Palavra-passe
+                        </label>
+
+                        <div class="password-box">
+
+                            <input
+                                type="password"
+                                id="senhaCadastro"
+                                placeholder="Crie uma palavra-passe"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                id="toggleCadastroPassword"
+                                class="toggle-password">
+                                👁
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="confirmarSenha">
+                            Confirmar palavra-passe
+                        </label>
+
+                        <input
+                            type="password"
+                            id="confirmarSenha"
+                            placeholder="Digite novamente a palavra-passe"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div
+                        id="mensagemCadastro"
+                        class="message"
+                        aria-live="polite">
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="main-button">
+                        Criar conta
+                    </button>
+
+
+                    <div class="register-link">
+
+                        <span>Já possui uma conta?</span>
+
+                        <button
+                            type="button"
+                            id="voltarLogin"
+                            class="link-button register-button">
+                            Voltar para o login
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         PAINEL VISUAL
+    ====================================================== -->
+
+    <div class="visual-panel">
+
+        <!-- DECORAÇÕES ANIMADAS -->
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+        <div class="circle circle-4"></div>
+
+
+        <!-- VISUAL LOGIN -->
+        <div class="visual-content visual-login">
+
+            <div class="visual-logo">
+                <img src="../assets/Img/img.ipnk/1791492867947.jpg"
+                     alt="Campus IPNK">
+            </div>
+
+            <h2>Campus IPNK</h2>
+
+            <p>
+                Instituto Politecnico Sambizanga
+            </p>
+
+            <span>
+                Educação, tecnologia e futuro.
+            </span>
+
+        </div>
+
+
+        <!-- VISUAL CADASTRO -->
+        <div class="visual-content visual-cadastro">
+
+            <div class="visual-logo">
+                <img src="../assets/Img/img.ipnk/1791492867947.jpg"
+                     alt="Campus IPNK">
+            </div>
+
+            <h2>Faça parte do Campus IPNK</h2>
+
+            <p>
+                Crie a sua conta de aluno e tenha acesso
+                às funcionalidades académicas.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     MODAL DE RECUPERAÇÃO
+====================================================== -->
+
+<div
+    class="modal"
+    id="modalRecuperacao">
+
+    <div class="modal-content">
+
+        <button
+            type="button"
+            id="fecharModal"
+            class="close-modal">
+            ×
+        </button>
+
+
+        <h2>Recuperar palavra-passe</h2>
+
+        <p>
+            Informe os dados da sua conta.
+        </p>
+
+
+        <div class="input-group">
+
+            <label for="tipoRecuperacao">
+                Tipo de conta
+            </label>
+
+            <select id="tipoRecuperacao">
+
+                <option value="">
+                    Selecionar
+                </option>
+
+                <option value="aluno">
+                    Aluno
+                </option>
+
+                <option value="professor">
+                    Professor
+                </option>
+
+                <option value="secretaria">
+                    Secretária
+                </option>
+
+                <option value="admin">
+                    Administrador
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label for="nomeRecuperacao">
+                Nome de utilizador
+            </label>
+
+            <input
+                type="text"
+                id="nomeRecuperacao"
+                placeholder="Digite o nome">
+        </div>
+
+
+        <div
+            id="mensagemRecuperacao"
+            class="message">
+        </div>
+
+
+        <button
+            type="button"
+            id="verificarConta"
+            class="main-button">
+            Verificar conta
+        </button>
+
+
+        <!-- NOVA SENHA -->
+
+        <div id="areaNovaSenha" class="hidden">
+
+            <div class="input-group">
+
+                <label for="novaSenha">
+                    Nova palavra-passe
+                </label>
+
+                <input
+                    type="password"
+                    id="novaSenha"
+                    placeholder="Nova palavra-passe">
+
+            </div>
+
+
+            <button
+                type="button"
+                id="alterarSenha"
+                class="main-button">
+                Alterar palavra-passe
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     NOTIFICAÇÃO DAS 4 TENTATIVAS
+====================================================== -->
+
+<div
+    class="notification"
+    id="notificacaoTentativas">
+
+    <div class="notification-content">
+
+        <div class="notification-icon">
+            !
+        </div>
+
+        <h3>Não conseguiu entrar?</h3>
+
+        <p id="notificacaoCadastro">
+            Parece que ainda não possui uma conta
+            ou os dados introduzidos estão incorretos.
+        </p>
+
+        <button
+            type="button"
+            id="abrirCadastroNotificacao"
+            class="main-button">
+            Criar conta agora
+        </button>
+
+        <button
+            type="button"
+            id="fecharNotificacao"
+            class="link-button">
+            Fechar
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<script src="../js/login.js"></script>
+
+</body>
+</html>

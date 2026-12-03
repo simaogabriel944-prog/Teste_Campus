@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cursos | Campus IPNK</title>
+
+    <link rel="stylesheet" href="../css/cursu.css">
+
+  
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+<!-- =========================
+     CABEÇALHO
+========================= -->
+<header class="header">
+
+    <div class="logo-area">
+
+        <img
+            src="../assets/Img/img.ipnk/1791492867947.jpg"
+            alt="Logo Campus IPNK"
+            class="logo"
+        >
+
+        <div class="logo-text">
+            <h1>Campus IPNK</h1>
+            <p>Instituto Politecnico Sambizanga</p>
+        </div>
+
+    </div>
+
+    <nav class="nav-menu" id="navMenu">
+
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            Início
+        </a>
+
+        <a href="sobre.html">
+            <i class="fa-solid fa-school"></i>
+            Sobre
+        </a>
+
+        <a href="curso.html" class="ativo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            Cursos
+        </a>
+
+        <a href="professores.html">
+            <i class="fa-solid fa-chalkboard-user"></i>
+            Professor
+        </a>
+
+        <a href="noticias.html">
+            <i class="fa-solid fa-newspaper"></i>
+            Informações
+        </a>
+
+        <a href="login.html">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            Entrar
+        </a>
+
+        <a href="sobr-dev.html">
+            <i class="fa-solid fa-code"></i>
+            Quem somos
+        </a>
+
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" onclick="abrirMenu()">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="tag">
+            <i class="fa-solid fa-graduation-cap"></i>
+            Formação profissional
+        </span>
+
+        <h2>
+            Descobre o teu caminho
+            <span>para o futuro.</span>
+        </h2>
+
+        <p>
+            Conhece os cursos disponíveis no Campus IPNK
+            e encontra a área de formação que combina
+            com os teus objetivos.
+        </p>
+
+        <a href="#cursos" class="btn-principal">
+            Explorar cursos
+            <i class="fa-solid fa-arrow-down"></i>
+        </a>
+
+    </div>
+
+    <div class="hero-decoration decoration-1"></div>
+    <div class="hero-decoration decoration-2"></div>
+    <div class="hero-decoration decoration-3"></div>
+
+</section>
+
+
+<!-- =========================
+     INTRODUÇÃO
+========================= -->
+<section class="introducao reveal">
+
+    <div class="titulo-secao">
+
+        <span class="mini-titulo">
+            <i class="fa-solid fa-book-open"></i>
+            Nossos cursos
+        </span>
+
+        <h2>
+            Escolhe a tua área de formação
+        </h2>
+
+        <p>
+            O Campus IPNK disponibiliza diferentes áreas de
+            formação técnica e profissional para preparar
+            os estudantes para novos desafios.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CURSOS
+========================= -->
+<section class="cursos-section" id="cursos">
+
+    <div class="container">
+
+        <!-- Pesquisa -->
+        <div class="pesquisa-box reveal">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="pesquisaCurso"
+                placeholder="Pesquisar curso..."
+                autocomplete="off"
+            >
+
+        </div>
+
+
+        <!-- Contador -->
+        <div class="resultado-pesquisa">
+            <span id="contadorCursos">4 cursos disponíveis</span>
+        </div>
+
+
+        <!-- GRID -->
+        <div class="cursos-grid" id="cursosGrid">
+
+            <!-- =========================
+                 INFORMÁTICA
+            ========================= -->
+            <article
+                class="curso-card reveal"
+                data-curso="informatica"
+                data-nome="Informática"
+            >
+
+                <div class="icone-curso informatica">
+                    <i class="fa-solid fa-laptop-code"></i>
+                </div>
+
+                <div class="curso-conteudo">
+
+                    <span class="numero-curso">
+                        01
+                    </span>
+
+                    <h3>
+                        Informática
+                    </h3>
+
+                    <p>
+                        Formação voltada para tecnologia,
+                        programação, sistemas e utilização
+                        de ferramentas informáticas.
+                    </p>
+
+                    <button
+                        class="btn-detalhes"
+                        onclick="abrirCurso('informatica')"
+                    >
+                        Ver detalhes
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- =========================
+                 ELECTROMECÂNICA
+            ========================= -->
+            <article
+                class="curso-card reveal"
+                data-curso="electromecanica"
+                data-nome="Electromecânica"
+            >
+
+                <div class="icone-curso electromecanica">
+                    <i class="fa-solid fa-gears"></i>
+                </div>
+
+                <div class="curso-conteudo">
+
+                    <span class="numero-curso">
+                        02
+                    </span>
+
+                    <h3>
+                        Electromecânica
+                    </h3>
+
+                    <p>
+                        Área que combina conhecimentos de
+                        mecânica, eletricidade e sistemas
+                        técnicos.
+                    </p>
+
+                    <button
+                        class="btn-detalhes"
+                        onclick="abrirCurso('electromecanica')"
+                    >
+                        Ver detalhes
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- =========================
+                 ELECTRICIDADE
+            ========================= -->
+            <article
+                class="curso-card reveal"
+                data-curso="electricidade"
+                data-nome="Electricidade"
+            >
+
+                <div class="icone-curso electricidade">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+
+                <div class="curso-conteudo">
+
+                    <span class="numero-curso">
+                        03
+                    </span>
+
+                    <h3>
+                        Electricidade
+                    </h3>
+
+                    <p>
+                        Formação direcionada para instalações,
+                        sistemas elétricos, manutenção e
+                        segurança.
+                    </p>
+
+                    <button
+                        class="btn-detalhes"
+                        onclick="abrirCurso('electricidade')"
+                    >
+                        Ver detalhes
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- =========================
+                 FRIO E CLIMATIZAÇÃO
+            ========================= -->
+            <article
+                class="curso-card reveal"
+                data-curso="frio"
+                data-nome="Frio e Climatização"
+            >
+
+                <div class="icone-curso frio">
+                    <i class="fa-solid fa-snowflake"></i>
+                </div>
+
+                <div class="curso-conteudo">
+
+                    <span class="numero-curso">
+                        04
+                    </span>
+
+                    <h3>
+                        Frio e Climatização
+                    </h3>
+
+                    <p>
+                        Formação relacionada com equipamentos
+                        de refrigeração, climatização, instalação
+                        e manutenção.
+                    </p>
+
+                    <button
+                        class="btn-detalhes"
+                        onclick="abrirCurso('frio')"
+                    >
+                        Ver detalhes
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- Sem resultados -->
+        <div id="semResultados" class="sem-resultados">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <h3>
+                Nenhum curso encontrado
+            </h3>
+
+            <p>
+                Tenta pesquisar utilizando outro nome.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FRASE FINAL
+========================= -->
+<section class="chamada-final reveal">
+
+    <div>
+
+        <span>
+            <i class="fa-solid fa-lightbulb"></i>
+            O teu futuro começa aqui
+        </span>
+
+        <h2>
+            Escolhe aprender.
+            Escolhe evoluir.
+        </h2>
+
+        <p>
+            Conhece melhor cada área e prepara-te para
+            construir o teu futuro profissional.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     MODAL DOS CURSOS
+========================= -->
+<div
+    class="modal-curso"
+    id="modalCurso"
+    aria-hidden="true"
+>
+
+    <div class="modal-overlay" onclick="fecharCurso()"></div>
+
+    <div class="modal-conteudo">
+
+        <button
+            class="fechar-modal"
+            onclick="fecharCurso()"
+            aria-label="Fechar"
+        >
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="modal-icone" id="modalIcone">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+
+        <span class="modal-tag" id="modalTag">
+            Curso
+        </span>
+
+        <h2 id="modalTitulo">
+            Nome do curso
+        </h2>
+
+        <p
+            class="modal-descricao"
+            id="modalDescricao"
+        >
+        </p>
+
+
+        <div class="informacoes-curso">
+
+            <div class="info-item">
+
+                <div class="info-icone">
+                    <i class="fa-solid fa-bullseye"></i>
+                </div>
+
+                <div>
+                    <span>Objetivo</span>
+
+                    <p id="modalObjetivo">
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="info-item">
+
+                <div class="info-icone">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+
+                <div>
+                    <span>Competências</span>
+
+                    <p id="modalCompetencias">
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="info-item">
+
+                <div class="info-icone">
+                    <i class="fa-solid fa-briefcase"></i>
+                </div>
+
+                <div>
+                    <span>Possíveis áreas de atuação</span>
+
+                    <p id="modalAtuacao">
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="modal-acoes">
+
+            <button
+                class="btn-modal"
+                onclick="fecharCurso()"
+            >
+                Fechar
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     VOLTAR AO TOPO
+========================= -->
+<button
+    id="btnTopo"
+    class="btn-topo"
+    onclick="voltarTopo()"
+    aria-label="Voltar ao topo"
+>
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+
+<!-- =========================
+     RODAPÉ
+========================= -->
+<footer class="footer">
+
+    <div class="footer-conteudo">
+
+        <div class="footer-logo">
+
+            <img
+                src="../assets/Img/img.ipnk/1791492867947.jpg"
+                alt="Logo IPNK"
+            >
+
+            <div>
+                <h3>
+                    Campus IPNK
+                </h3>
+
+                <p>
+                    Instituto Politecnico Sambizanga
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <a href="index.html">
+                Início
+            </a>
+
+            <a href="sobre.html">
+                Sobre
+            </a>
+
+            <a href="curso.html">
+                Cursos
+            </a>
+
+            <a href="noticias.html">
+                Informações
+            </a>
+
+            <a href="login.html">
+                Entrar
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © <span id="anoAtual"></span>
+            Campus IPNK. Todos os direitos reservados.
+        </p>
+
+        <p>
+            Desenvolvido pela equipa do Campus IPNK.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="../js/cursu.js"></script>
+
+</body>
+</html>
